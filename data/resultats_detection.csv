@@ -1,0 +1,7 @@
+﻿classe;objets;yolo11s.pt;rtdetr-l.pt
+pieton;146;0.950;0.948
+voiture;129;0.936;0.938
+moto;69;0.782;0.772
+camion;9;0.822;0.881
+velo;2;1.000;0.833
+mAP50;355;0.898;0.874

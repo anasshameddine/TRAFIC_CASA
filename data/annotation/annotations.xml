@@ -1,0 +1,425 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="img_001.jpg" width="1920" height="1080">
+    <box label="velo" occluded="0" xtl="959.1" ytl="541.4" xbr="1113.2" ybr="683.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="980.8" ytl="455.9" xbr="1083.0" ybr="649.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="845.0" ytl="535.2" xbr="1008.0" ybr="596.4" z_order="0" />
+    <box label="pieton" occluded="0" xtl="772.1" ytl="509.1" xbr="831.3" ybr="610.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1617.1" ytl="566.4" xbr="1772.3" ybr="940.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1086.6" ytl="501.8" xbr="1424.1" ybr="669.3" z_order="0" />
+    <box label="moto" occluded="0" xtl="729.3" ytl="556.2" xbr="852.3" ybr="624.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1663.3" ytl="518.0" xbr="1918.9" ybr="648.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="609.4" ytl="553.6" xbr="727.2" ybr="619.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="645.6" ytl="515.8" xbr="697.5" ybr="608.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="53.9" ytl="451.1" xbr="146.8" ybr="726.1" z_order="0" />
+    <box label="moto" occluded="0" xtl="239.3" ytl="535.8" xbr="353.3" ybr="683.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="172.7" ytl="441.8" xbr="289.7" ybr="681.1" z_order="0" />
+    <box label="moto" occluded="0" xtl="6.8" ytl="533.8" xbr="309.8" ybr="719.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1356.5" ytl="256.5" xbr="1635.0" ybr="934.8" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1.5" ytl="449.2" xbr="83.2" ybr="601.0" z_order="0" />
+  </image>
+  <image id="1" name="img_002.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="990.1" ytl="305.9" xbr="1170.2" ybr="884.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="254.0" ytl="443.1" xbr="344.2" ybr="677.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1153.7" ytl="580.8" xbr="1290.9" ybr="876.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="740.3" ytl="521.0" xbr="904.5" ybr="596.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1621.9" ytl="437.2" xbr="1766.6" ybr="707.9" z_order="0" />
+    <box label="velo" occluded="0" xtl="1566.5" ytl="564.0" xbr="1856.2" ybr="719.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1165.0" ytl="499.3" xbr="1300.9" ybr="628.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1259.4" ytl="508.7" xbr="1349.9" ybr="616.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="228.3" ytl="532.9" xbr="440.4" ybr="685.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1387.4" ytl="540.8" xbr="1458.2" ybr="597.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="3.3" ytl="542.2" xbr="302.7" ybr="719.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1738.5" ytl="516.4" xbr="1920.0" ybr="636.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="392.8" ytl="532.2" xbr="511.5" ybr="597.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1491.9" ytl="536.7" xbr="1539.7" ybr="599.3" z_order="0" />
+    <box label="pieton" occluded="0" xtl="57.3" ytl="451.7" xbr="155.3" ybr="726.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1489.6" ytl="535.9" xbr="1603.3" ybr="600.7" z_order="0" />
+    <box label="moto" occluded="0" xtl="217.0" ytl="590.8" xbr="312.2" ybr="711.3" z_order="0" />
+    <box label="pieton" occluded="0" xtl="6.6" ytl="456.1" xbr="128.7" ybr="721.3" z_order="0" />
+  </image>
+  <image id="2" name="img_003.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="257.2" ytl="438.9" xbr="371.1" ybr="679.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="852.3" ytl="591.5" xbr="987.3" ybr="848.3" z_order="0" />
+    <box label="voiture" occluded="0" xtl="410.2" ytl="489.1" xbr="741.8" ybr="632.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1584.0" ytl="518.8" xbr="1913.8" ybr="652.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1070.8" ytl="509.2" xbr="1344.4" ybr="619.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="706.1" ytl="332.8" xbr="877.6" ybr="847.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="222.4" ytl="534.9" xbr="441.5" ybr="692.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1365.2" ytl="495.3" xbr="1682.4" ybr="631.4" z_order="0" />
+    <box label="pieton" occluded="0" xtl="33.7" ytl="452.3" xbr="168.0" ybr="723.0" z_order="0" />
+    <box label="moto" occluded="0" xtl="7.5" ytl="544.8" xbr="255.4" ybr="719.9" z_order="0" />
+    <box label="moto" occluded="0" xtl="147.9" ytl="565.5" xbr="290.8" ybr="709.6" z_order="0" />
+  </image>
+  <image id="3" name="img_004.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="645.1" ytl="589.4" xbr="745.5" ybr="831.4" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1589.3" ytl="520.3" xbr="1916.9" ybr="653.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="258.0" ytl="440.5" xbr="364.5" ybr="658.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="484.6" ytl="367.9" xbr="675.6" ybr="840.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="822.1" ytl="518.9" xbr="1047.1" ybr="634.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1221.4" ytl="496.6" xbr="1565.6" ybr="635.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1066.2" ytl="508.5" xbr="1330.5" ybr="615.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="236.3" ytl="541.1" xbr="445.5" ybr="681.7" z_order="0" />
+    <box label="pieton" occluded="0" xtl="77.3" ytl="443.0" xbr="156.8" ybr="718.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="164.3" ytl="570.1" xbr="321.6" ybr="709.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1566.2" ytl="515.5" xbr="1719.4" ybr="596.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="19.5" ytl="447.2" xbr="126.2" ybr="707.9" z_order="0" />
+    <box label="moto" occluded="0" xtl="4.1" ytl="571.6" xbr="184.3" ybr="717.7" z_order="0" />
+  </image>
+  <image id="4" name="img_005.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="256.6" ytl="440.7" xbr="364.0" ybr="653.4" z_order="0" />
+    <box label="pieton" occluded="0" xtl="545.6" ytl="395.0" xbr="673.1" ybr="762.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="411.0" ytl="461.5" xbr="493.1" ybr="629.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="985.6" ytl="507.9" xbr="1244.9" ybr="613.8" z_order="0" />
+    <box label="pieton" occluded="0" xtl="641.1" ytl="568.5" xbr="728.6" ybr="764.6" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1153.9" ytl="492.9" xbr="1486.6" ybr="635.4" z_order="0" />
+    <box label="moto" occluded="0" xtl="5.8" ytl="536.5" xbr="322.8" ybr="718.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="476.5" ytl="455.1" xbr="557.1" ybr="648.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="14.1" ytl="447.2" xbr="96.9" ybr="672.7" z_order="0" />
+    <box label="moto" occluded="0" xtl="249.8" ytl="532.2" xbr="444.8" ybr="684.7" z_order="0" />
+    <box label="pieton" occluded="0" xtl="61.0" ytl="447.8" xbr="190.5" ybr="718.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1453.3" ytl="512.7" xbr="1894.4" ybr="689.1" z_order="0" />
+    <box label="moto" occluded="0" xtl="216.1" ytl="562.8" xbr="322.7" ybr="708.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1696.4" ytl="517.1" xbr="1905.4" ybr="594.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="405.4" ytl="556.8" xbr="560.8" ybr="671.1" z_order="0" />
+  </image>
+  <image id="5" name="img_006.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="309.1" ytl="440.0" xbr="429.0" ybr="673.0" z_order="0" />
+    <box label="moto" occluded="0" xtl="1259.3" ytl="541.1" xbr="1468.0" ybr="671.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1474.2" ytl="522.2" xbr="1813.6" ybr="661.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="540.5" ytl="417.7" xbr="653.4" ybr="717.7" z_order="0" />
+    <box label="pieton" occluded="0" xtl="687.8" ytl="458.6" xbr="790.1" ybr="647.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="242.8" ytl="533.9" xbr="501.2" ybr="690.7" z_order="0" />
+    <box label="moto" occluded="0" xtl="638.5" ytl="542.8" xbr="857.0" ybr="685.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="749.5" ytl="505.0" xbr="947.7" ybr="616.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1274.5" ytl="481.4" xbr="1378.9" ybr="640.4" z_order="0" />
+    <box label="moto" occluded="0" xtl="3.3" ytl="542.4" xbr="314.4" ybr="719.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1018.5" ytl="488.4" xbr="1316.3" ybr="638.1" z_order="0" />
+    <box label="pieton" occluded="0" xtl="19.8" ytl="443.3" xbr="190.4" ybr="716.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="645.4" ytl="562.4" xbr="739.8" ybr="718.7" z_order="0" />
+    <box label="moto" occluded="0" xtl="221.1" ytl="569.5" xbr="323.5" ybr="707.7" z_order="0" />
+  </image>
+  <image id="6" name="img_007.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="668.3" ytl="457.0" xbr="774.4" ybr="695.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1254.2" ytl="516.1" xbr="1594.0" ybr="650.4" z_order="0" />
+    <box label="pieton" occluded="0" xtl="445.8" ytl="437.1" xbr="544.9" ybr="703.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="906.4" ytl="538.9" xbr="1156.0" ybr="694.7" z_order="0" />
+    <box label="pieton" occluded="0" xtl="522.4" ytl="558.9" xbr="587.5" ybr="697.6" z_order="0" />
+    <box label="voiture" occluded="0" xtl="227.1" ytl="492.9" xbr="476.5" ybr="623.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="969.4" ytl="462.3" xbr="1073.1" ybr="663.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="1177.5" ytl="537.8" xbr="1273.0" ybr="625.2" z_order="0" />
+    <box label="moto" occluded="0" xtl="602.0" ytl="540.9" xbr="854.5" ybr="692.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="2.1" ytl="546.1" xbr="311.6" ybr="721.8" z_order="0" />
+    <box label="pieton" occluded="0" xtl="907.3" ytl="471.5" xbr="990.4" ybr="652.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="62.2" ytl="451.0" xbr="184.3" ybr="721.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="743.2" ytl="482.7" xbr="972.1" ybr="611.0" z_order="0" />
+    <box label="camion" occluded="0" xtl="1742.3" ytl="479.5" xbr="1920.0" ybr="643.4" z_order="0" />
+  </image>
+  <image id="7" name="img_008.jpg" width="1920" height="1080">
+    <box label="voiture" occluded="0" xtl="878.0" ytl="506.3" xbr="1221.4" ybr="651.8" z_order="0" />
+    <box label="pieton" occluded="0" xtl="341.1" ytl="434.8" xbr="430.9" ybr="684.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1441.4" ytl="456.8" xbr="1541.6" ybr="673.1" z_order="0" />
+    <box label="pieton" occluded="0" xtl="417.8" ytl="552.0" xbr="478.7" ybr="678.2" z_order="0" />
+    <box label="camion" occluded="0" xtl="1684.4" ytl="401.2" xbr="1920.0" ybr="673.3" z_order="0" />
+    <box label="moto" occluded="0" xtl="500.6" ytl="530.0" xbr="635.9" ybr="630.1" z_order="0" />
+    <box label="pieton" occluded="0" xtl="539.0" ytl="502.0" xbr="602.5" ybr="609.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="33.4" ytl="452.7" xbr="194.9" ybr="719.7" z_order="0" />
+    <box label="moto" occluded="0" xtl="6.8" ytl="523.2" xbr="341.7" ybr="725.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1388.1" ytl="542.4" xbr="1451.8" ybr="607.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="214.5" ytl="463.0" xbr="523.2" ybr="640.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="112.5" ytl="446.6" xbr="205.5" ybr="709.8" z_order="0" />
+    <box label="moto" occluded="0" xtl="220.2" ytl="547.3" xbr="351.3" ybr="711.1" z_order="0" />
+    <box label="moto" occluded="0" xtl="1373.1" ytl="564.4" xbr="1633.4" ybr="705.1" z_order="0" />
+    <box label="moto" occluded="0" xtl="0.4" ytl="639.3" xbr="47.2" ybr="744.8" z_order="0" />
+    <box label="moto" occluded="0" xtl="1610" ytl="590" xbr="1800" ybr="710" z_order="0" /><box label="pieton" occluded="0" xtl="1575" ytl="470" xbr="1640" ybr="630" z_order="0" /></image>
+  <image id="8" name="img_009.jpg" width="1920" height="1080">
+    <box label="voiture" occluded="0" xtl="371.7" ytl="494.0" xbr="728.1" ybr="650.3" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1008.0" ytl="530.2" xbr="1179.2" ybr="602.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="264.4" ytl="446.2" xbr="353.2" ybr="666.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="349.3" ytl="551.9" xbr="402.6" ybr="667.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1281.6" ytl="488.0" xbr="1528.0" ybr="684.0" z_order="0" />
+    <box label="moto" occluded="0" xtl="9.1" ytl="564.3" xbr="178.2" ybr="742.2" z_order="0" />
+    <box label="moto" occluded="0" xtl="108.3" ytl="542.3" xbr="293.3" ybr="711.9" z_order="0" />
+    <box label="camion" occluded="0" xtl="1623.9" ytl="350.5" xbr="1911.8" ybr="614.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1202.7" ytl="570.2" xbr="1224.2" ybr="598.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="2.5" ytl="446.0" xbr="61.3" ybr="712.1" z_order="0" />
+  <box label="pieton" occluded="0" xtl="62" ytl="448" xbr="130" ybr="670" z_order="0" /></image>
+  <image id="9" name="img_010.jpg" width="1920" height="1080">
+    <box label="moto" occluded="0" xtl="229.0" ytl="544.9" xbr="385.5" ybr="709.8" z_order="0" />
+    <box label="moto" occluded="0" xtl="4.5" ytl="548.0" xbr="170.3" ybr="744.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1486.1" ytl="535.8" xbr="1540.6" ybr="598.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1456.1" ytl="548.0" xbr="1498.3" ybr="595.3" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1262.7" ytl="530.5" xbr="1294.1" ybr="598.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1730" ytl="460" xbr="1920" ybr="712" z_order="0" />
+    <box label="pieton" occluded="0" xtl="0.8" ytl="417.8" xbr="70.8" ybr="717.8" z_order="0" />
+    <box label="pieton" occluded="0" xtl="83.9" ytl="441.9" xbr="191.7" ybr="656.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="309.6" ytl="549.8" xbr="361.0" ybr="608.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="95.7" ytl="445.6" xbr="263.0" ybr="708.6" z_order="0" />
+  </image>
+  <image id="10" name="img_011.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="311.1" ytl="432.7" xbr="418.8" ybr="625.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="0.8" ytl="537.9" xbr="150.3" ybr="745.0" z_order="0" />
+    <box label="moto" occluded="0" xtl="295.3" ytl="528.9" xbr="514.6" ybr="693.1" z_order="0" />
+    <box label="pieton" occluded="0" xtl="81.2" ytl="441.3" xbr="190.4" ybr="674.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1484.5" ytl="536.0" xbr="1540.3" ybr="599.0" z_order="0" />
+    <box label="moto" occluded="0" xtl="229.6" ytl="542.4" xbr="383.8" ybr="710.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="158.8" ytl="443.1" xbr="272.6" ybr="713.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1455.3" ytl="547.4" xbr="1497.6" ybr="595.3" z_order="0" />
+  <box label="pieton" occluded="0" xtl="362" ytl="442" xbr="430" ybr="620" z_order="0" /></image>
+  <image id="11" name="img_012.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="585.1" ytl="448.3" xbr="692.2" ybr="694.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="355.4" ytl="442.5" xbr="465.9" ybr="661.2" z_order="0" />
+    <box label="moto" occluded="0" xtl="2.8" ytl="499.6" xbr="312.3" ybr="744.0" z_order="0" />
+    <box label="moto" occluded="0" xtl="511.3" ytl="537.4" xbr="777.0" ybr="697.8" z_order="0" />
+    <box label="moto" occluded="0" xtl="297.9" ytl="527.4" xbr="525.9" ybr="671.4" z_order="0" />
+    <box label="moto" occluded="0" xtl="233.8" ytl="539.6" xbr="376.2" ybr="709.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1454.8" ytl="547.9" xbr="1496.8" ybr="595.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1485.7" ytl="535.1" xbr="1541.3" ybr="599.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1397.0" ytl="530.8" xbr="1423.1" ybr="597.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1471.3" ytl="549.9" xbr="1504.1" ybr="596.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="259.2" ytl="525.3" xbr="436.6" ybr="689.4" z_order="0" />
+  <box label="pieton" occluded="0" xtl="60" ytl="418" xbr="175" ybr="630" z_order="0" /></image>
+  <image id="12" name="img_013.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="1060.7" ytl="451.8" xbr="1170.3" ybr="686.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="663.5" ytl="532.4" xbr="1023.9" ybr="747.9" z_order="0" />
+    <box label="moto" occluded="0" xtl="355.1" ytl="544.8" xbr="639.9" ybr="721.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="1004.0" ytl="553.0" xbr="1265.7" ybr="704.7" z_order="0" />
+    <box label="pieton" occluded="0" xtl="765.5" ytl="415.9" xbr="907.5" ybr="715.1" z_order="0" />
+    <box label="pieton" occluded="0" xtl="426.0" ytl="442.1" xbr="546.0" ybr="686.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="579.1" ytl="476.6" xbr="684.2" ybr="662.7" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1458.8" ytl="529.3" xbr="1484.3" ybr="601.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="84.1" ytl="489.0" xbr="127.3" ybr="632.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="112.8" ytl="472.5" xbr="173.7" ybr="634.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="369.0" ytl="440.9" xbr="465.1" ybr="677.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1482.9" ytl="535.9" xbr="1540.9" ybr="598.6" z_order="0" />
+    <box label="camion" occluded="0" xtl="0.9" ytl="400.3" xbr="86.9" ybr="737.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="576.8" ytl="552.5" xbr="704.0" ybr="667.4" z_order="0" />
+  </image>
+  <image id="13" name="img_014.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="1193.3" ytl="462.7" xbr="1317.8" ybr="696.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1127.2" ytl="456.3" xbr="1208.4" ybr="631.2" z_order="0" />
+    <box label="camion" occluded="0" xtl="0.0" ytl="216.9" xbr="800.8" ybr="791.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1483.3" ytl="535.4" xbr="1538.9" ybr="598.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1280.1" ytl="464.6" xbr="1347.2" ybr="671.4" z_order="0" />
+    <box label="pieton" occluded="0" xtl="822.5" ytl="526.9" xbr="854.0" ybr="594.2" z_order="0" />
+    <box label="moto" occluded="0" xtl="1365.6" ytl="567.7" xbr="1460.8" ybr="697.2" z_order="0" />
+    <box label="moto" occluded="0" xtl="1402.3" ytl="538.8" xbr="1458.0" ybr="615.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1524.2" ytl="562.1" xbr="1539.6" ybr="600.0" z_order="0" />
+    <box label="moto" occluded="0" xtl="1105.3" ytl="603.9" xbr="1312.7" ybr="716.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="1374.7" ytl="540.7" xbr="1460.6" ybr="637.0" z_order="0" />
+  <box label="moto" occluded="0" xtl="1280" ytl="580" xbr="1420" ybr="695" z_order="0" /><box label="moto" occluded="0" xtl="1656" ytl="565" xbr="1800" ybr="642" z_order="0" /><box label="pieton" occluded="0" xtl="1733" ytl="515" xbr="1770" ybr="610" z_order="0" /></image>
+  <image id="14" name="img_015.jpg" width="1920" height="1080">
+    <box label="voiture" occluded="0" xtl="3.7" ytl="467.1" xbr="378.3" ybr="706.7" z_order="0" />
+    <box label="camion" occluded="0" xtl="766.4" ytl="218.0" xbr="1813.5" ybr="813.4" z_order="0" />
+  </image>
+  <image id="15" name="img_016.jpg" width="1920" height="1080">
+    <box label="voiture" occluded="0" xtl="748.8" ytl="480.2" xbr="1504.8" ybr="715.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1716.4" ytl="521.8" xbr="1920.0" ybr="656.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1486.7" ytl="535.7" xbr="1540.5" ybr="599.3" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1458.4" ytl="549.4" xbr="1495.0" ybr="594.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="0.0" ytl="360.9" xbr="517.6" ybr="771.5" z_order="0" />
+  </image>
+  <image id="16" name="img_017.jpg" width="1920" height="1080">
+    <box label="moto" occluded="0" xtl="155.6" ytl="548.0" xbr="327.2" ybr="642.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="220.5" ytl="481.1" xbr="281.9" ybr="616.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="0.7" ytl="534.5" xbr="134.9" ybr="683.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="775.6" ytl="367.2" xbr="1835.8" ybr="778.2" z_order="0" />
+    </image>
+  <image id="17" name="img_018.jpg" width="1920" height="1080">
+    <box label="voiture" occluded="0" xtl="1776.4" ytl="525.1" xbr="1919.3" ybr="669.3" z_order="0" />
+    <box label="voiture" occluded="0" xtl="499.0" ytl="433.3" xbr="1517.5" ybr="776.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="433.4" ytl="422.9" xbr="840.4" ybr="695.3" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1477.6" ytl="540.9" xbr="1502.8" ybr="599.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="25.3" ytl="467.1" xbr="299.5" ybr="647.7" z_order="0" />
+    <box label="pieton" occluded="0" xtl="81.9" ytl="453.6" xbr="154.5" ybr="660.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="0.8" ytl="425.6" xbr="70.9" ybr="669.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="427.0" ytl="491.0" xbr="471.9" ybr="619.6" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1500.8" ytl="535.1" xbr="1540.5" ybr="598.3" z_order="0" />
+    </image>
+  <image id="18" name="img_019.jpg" width="1920" height="1080">
+    <box label="moto" occluded="0" xtl="1297.8" ytl="543.6" xbr="1538.3" ybr="698.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="207.9" ytl="455.5" xbr="855.3" ybr="713.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1363.5" ytl="471.1" xbr="1466.6" ybr="663.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="5.1" ytl="466.3" xbr="333.3" ybr="772.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1132.2" ytl="531.7" xbr="1165.9" ybr="598.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1157.9" ytl="534.8" xbr="1177.3" ybr="597.8" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1308.3" ytl="477.8" xbr="1369.0" ybr="618.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1523.9" ytl="441.3" xbr="1919.2" ybr="705.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1482.6" ytl="535.2" xbr="1540.5" ybr="598.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1.5" ytl="395.5" xbr="153.8" ybr="642.5" z_order="0" />
+  </image>
+  <image id="19" name="img_020.jpg" width="1920" height="1080">
+    <box label="voiture" occluded="0" xtl="623.9" ytl="498.6" xbr="1041.9" ybr="654.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="2.5" ytl="474.4" xbr="547.8" ybr="713.3" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1562.7" ytl="400.7" xbr="1754.7" ybr="689.1" z_order="0" />
+  <box label="moto" occluded="0" xtl="1165" ytl="480" xbr="1880" ybr="715" z_order="0" /><box label="voiture" occluded="0" xtl="1735" ytl="570" xbr="1880" ybr="650" z_order="0" /></image>
+  <image id="20" name="img_021.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="0.2" ytl="454.6" xbr="74.2" ybr="714.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="108.4" ytl="416.9" xbr="1110.4" ybr="812.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="939.2" ytl="493.1" xbr="1576.8" ybr="701.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1815" ytl="515" xbr="1920" ybr="682" z_order="0" /></image>
+  <image id="21" name="img_022.jpg" width="1920" height="1080">
+    <box label="voiture" occluded="0" xtl="1572.7" ytl="512.7" xbr="1888.2" ybr="652.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="979.3" ytl="531.0" xbr="1146.4" ybr="601.0" z_order="0" />
+    <box label="camion" occluded="0" xtl="1306.3" ytl="435.1" xbr="1631.1" ybr="614.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="0.0" ytl="433.0" xbr="903.7" ybr="786.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1816.9" ytl="516.1" xbr="1918.6" ybr="682.8" z_order="0" />
+    </image>
+  <image id="22" name="img_023.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="64.2" ytl="377.7" xbr="184.4" ybr="798.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="548.3" ytl="475.5" xbr="1218.7" ybr="717.3" z_order="0" />
+    <box label="pieton" occluded="0" xtl="183.5" ytl="424.5" xbr="287.0" ybr="782.0" z_order="0" />
+    <box label="camion" occluded="0" xtl="991.8" ytl="418.7" xbr="1294.7" ybr="604.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1509.6" ytl="446.9" xbr="1914.5" ybr="721.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1417.1" ytl="526.0" xbr="1445.2" ybr="600.2" z_order="0" />
+  </image>
+  <image id="23" name="img_024.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="340.7" ytl="322.8" xbr="492.8" ybr="847.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="460.3" ytl="400.5" xbr="623.0" ybr="845.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1580.8" ytl="520.9" xbr="1855.0" ybr="626.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1811.4" ytl="509.1" xbr="1919.5" ybr="710.1" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1494.4" ytl="531.7" xbr="1516.1" ybr="604.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="195.3" ytl="447.7" xbr="936.0" ybr="763.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1478.0" ytl="534.9" xbr="1499.9" ybr="602.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1512.9" ytl="537.1" xbr="1590.8" ybr="600.1" z_order="0" />
+  <box label="voiture" occluded="0" xtl="0" ytl="460" xbr="200" ybr="680" z_order="0" /></image>
+  <image id="24" name="img_025.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="880.9" ytl="301.7" xbr="1065.6" ybr="924.1" z_order="0" />
+    <box label="pieton" occluded="0" xtl="674.9" ytl="186.9" xbr="869.3" ybr="964.6" z_order="0" />
+    <box label="voiture" occluded="0" xtl="2.3" ytl="458.5" xbr="549.2" ybr="790.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1344.6" ytl="504.0" xbr="1633.5" ybr="645.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1225.0" ytl="522.9" xbr="1370.7" ybr="595.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="713.5" ytl="474.3" xbr="1339.5" ybr="705.5" z_order="0" />
+    <box label="camion" occluded="0" xtl="562.5" ytl="469.2" xbr="721.9" ybr="594.1" z_order="0" />
+    </image>
+  <image id="25" name="img_026.jpg" width="1920" height="1080">
+    <box label="voiture" occluded="0" xtl="0.9" ytl="463.8" xbr="816.1" ybr="705.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="1367.6" ytl="531.3" xbr="1427.2" ybr="611.4" z_order="0" />
+    <box label="voiture" occluded="0" xtl="865.1" ytl="526.1" xbr="1024.9" ybr="599.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1463.7" ytl="547.9" xbr="1497.5" ybr="594.4" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1631.1" ytl="528.2" xbr="1660.0" ybr="605.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1486.6" ytl="535.6" xbr="1591.1" ybr="599.3" z_order="0" />
+    <box label="moto" occluded="0" xtl="0.3" ytl="663.5" xbr="52.9" ybr="810.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1693.4" ytl="565.1" xbr="1754.1" ybr="622.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1690" ytl="210" xbr="1920" ybr="1075" z_order="0" /></image>
+  <image id="26" name="img_027.jpg" width="1920" height="1080">
+    <box label="voiture" occluded="0" xtl="179.3" ytl="433.1" xbr="952.6" ybr="770.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1136.7" ytl="526.6" xbr="1279.4" ybr="607.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1205.1" ytl="486.3" xbr="1898.6" ybr="710.2" z_order="0" />
+    <box label="moto" occluded="0" xtl="1052.2" ytl="548.3" xbr="1105.8" ybr="599.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1315.0" ytl="203.1" xbr="1550.6" ybr="963.6" z_order="0" />
+    <box label="voiture" occluded="0" xtl="0.6" ytl="556.9" xbr="174.8" ybr="685.9" z_order="0" />
+    </image>
+  <image id="27" name="img_028.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="730.3" ytl="309.4" xbr="925.3" ybr="864.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1280.9" ytl="523.4" xbr="1664.2" ybr="647.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="0.0" ytl="453.0" xbr="751.4" ybr="779.3" z_order="0" />
+    <box label="voiture" occluded="0" xtl="887.0" ytl="493.5" xbr="1349.0" ybr="708.8" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1780.5" ytl="521.2" xbr="1823.2" ybr="610.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1247.0" ytl="562.6" xbr="1343.4" ybr="602.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1828.2" ytl="510.5" xbr="1919.1" ybr="715.9" z_order="0" />
+    </image>
+  <image id="28" name="img_029.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="432.3" ytl="329.8" xbr="616.7" ybr="853.4" z_order="0" />
+    <box label="pieton" occluded="0" xtl="313.0" ytl="428.7" xbr="404.5" ybr="606.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1210.8" ytl="523.0" xbr="1539.9" ybr="649.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="3.4" ytl="482.8" xbr="407.4" ybr="799.4" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1506.6" ytl="483.8" xbr="1918.7" ybr="701.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="584.1" ytl="408.0" xbr="1173.8" ybr="729.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="376.3" ytl="501.4" xbr="472.1" ybr="625.8" z_order="0" />
+  </image>
+  <image id="29" name="img_030.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="403.4" ytl="328.2" xbr="599.8" ybr="843.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1028.5" ytl="459.0" xbr="1910.6" ybr="762.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="291.8" ytl="429.4" xbr="395.9" ybr="596.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="3.7" ytl="439.8" xbr="377.8" ybr="803.6" z_order="0" />
+    <box label="voiture" occluded="0" xtl="570.2" ytl="469.6" xbr="1049.2" ybr="735.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1643.2" ytl="432.0" xbr="1915.4" ybr="701.9" z_order="0" />
+  </image>
+  <image id="30" name="img_031.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="419.8" ytl="323.3" xbr="611.7" ybr="849.8" z_order="0" />
+    <box label="pieton" occluded="0" xtl="694.1" ytl="425.8" xbr="830.2" ybr="689.7" z_order="0" />
+    <box label="pieton" occluded="0" xtl="272.9" ytl="421.2" xbr="386.7" ybr="692.1" z_order="0" />
+    <box label="moto" occluded="0" xtl="627.9" ytl="536.7" xbr="924.4" ybr="719.3" z_order="0" />
+    <box label="pieton" occluded="0" xtl="171.0" ytl="441.5" xbr="250.8" ybr="685.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="992.8" ytl="395.9" xbr="1836.8" ybr="733.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="391.3" ytl="514.5" xbr="710.0" ybr="635.5" z_order="0" />
+    </image>
+  <image id="31" name="img_032.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="420.2" ytl="324.4" xbr="607.6" ybr="851.3" z_order="0" />
+    <box label="pieton" occluded="0" xtl="331.4" ytl="413.2" xbr="434.8" ybr="713.4" z_order="0" />
+    <box label="pieton" occluded="0" xtl="233.9" ytl="432.0" xbr="337.7" ybr="718.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1434.0" ytl="491.2" xbr="1810.1" ybr="662.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1771.7" ytl="444.5" xbr="1880.6" ybr="684.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="115.8" ytl="550.4" xbr="184.8" ybr="595.3" z_order="0" />
+    <box label="voiture" occluded="0" xtl="563.7" ytl="457.8" xbr="1403.1" ybr="766.9" z_order="0" />
+  </image>
+  <image id="32" name="img_033.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="426.5" ytl="325.2" xbr="625.1" ybr="855.3" z_order="0" />
+    <box label="voiture" occluded="0" xtl="604.1" ytl="495.1" xbr="906.8" ybr="646.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="310.5" ytl="397.4" xbr="462.4" ybr="702.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1855.8" ytl="520.6" xbr="1919.5" ybr="686.3" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1779.1" ytl="537.8" xbr="1877.4" ybr="627.7" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1392.3" ytl="486.5" xbr="1843.7" ybr="673.7" z_order="0" />
+    </image>
+  <image id="33" name="img_034.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="661.0" ytl="379.2" xbr="829.8" ybr="778.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="374.4" ytl="376.6" xbr="536.5" ybr="815.7" z_order="0" />
+    <box label="pieton" occluded="0" xtl="534.2" ytl="400.4" xbr="659.9" ybr="778.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1416.3" ytl="480.5" xbr="1732.3" ybr="686.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1091.5" ytl="495.1" xbr="1483.2" ybr="649.0" z_order="0" />
+    <box label="moto" occluded="0" xtl="116.1" ytl="554.1" xbr="178.1" ybr="594.9" z_order="0" />
+  </image>
+  <image id="34" name="img_035.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="306.4" ytl="406.0" xbr="426.9" ybr="734.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="873.8" ytl="346.1" xbr="1073.0" ybr="854.3" z_order="0" />
+    <box label="pieton" occluded="0" xtl="691.6" ytl="385.0" xbr="863.4" ybr="836.5" z_order="0" />
+    <box label="moto" occluded="0" xtl="1134.3" ytl="554.0" xbr="1204.5" ybr="599.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1455.7" ytl="546.8" xbr="1507.5" ybr="595.8" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1489.9" ytl="467.9" xbr="1909.7" ybr="710.0" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1.3" ytl="497.5" xbr="33.8" ybr="600.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="51.7" ytl="489.3" xbr="89.9" ybr="623.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="0.0" ytl="470.8" xbr="529.8" ybr="643.3" z_order="0" />
+    </image>
+  <image id="35" name="img_036.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="1283.1" ytl="234.7" xbr="1581.2" ybr="934.4" z_order="0" />
+    <box label="pieton" occluded="0" xtl="887.4" ytl="314.2" xbr="1102.2" ybr="876.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="232.6" ytl="426.1" xbr="332.4" ybr="692.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="54.7" ytl="492.1" xbr="91.7" ybr="603.3" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1194.7" ytl="486.5" xbr="1588.1" ybr="653.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1704.5" ytl="442.1" xbr="1919.4" ybr="716.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="0.0" ytl="495.0" xbr="19.6" ybr="602.1" z_order="0" />
+    <box label="moto" occluded="0" xtl="116.6" ytl="553.2" xbr="176.6" ybr="596.1" z_order="0" />
+  </image>
+  <image id="36" name="img_037.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="1264.6" ytl="222.7" xbr="1596.2" ybr="997.8" z_order="0" />
+    <box label="pieton" occluded="0" xtl="182.8" ytl="440.1" xbr="265.6" ybr="669.9" z_order="0" />
+    <box label="pieton" occluded="0" xtl="33.7" ytl="488.0" xbr="78.5" ybr="595.9" z_order="0" />
+    <box label="voiture" occluded="0" xtl="243.9" ytl="452.5" xbr="630.8" ybr="647.1" z_order="0" />
+  </image>
+  <image id="37" name="img_038.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="154.2" ytl="451.7" xbr="239.2" ybr="646.1" z_order="0" />
+    <box label="pieton" occluded="0" xtl="9.6" ytl="491.5" xbr="50.6" ybr="619.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1455.7" ytl="547.9" xbr="1494.5" ybr="595.0" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1483.7" ytl="534.6" xbr="1540.2" ybr="599.5" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1688.0" ytl="464.1" xbr="1920.0" ybr="692.4" z_order="0" />
+  </image>
+  <image id="38" name="img_039.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="94.1" ytl="460.4" xbr="164.8" ybr="642.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1482.3" ytl="534.4" xbr="1540.5" ybr="599.5" z_order="0" />
+    <box label="pieton" occluded="0" xtl="8.5" ytl="483.5" xbr="67.6" ybr="627.2" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1456.5" ytl="548.0" xbr="1494.4" ybr="594.0" z_order="0" />
+    <box label="moto" occluded="0" xtl="291.7" ytl="537.1" xbr="322.7" ybr="600.9" z_order="0" />
+  </image>
+  <image id="39" name="img_040.jpg" width="1920" height="1080">
+    <box label="pieton" occluded="0" xtl="91.7" ytl="469.1" xbr="148.4" ybr="630.3" z_order="0" />
+    <box label="pieton" occluded="0" xtl="13.7" ytl="475.7" xbr="71.1" ybr="628.6" z_order="0" />
+    <box label="moto" occluded="0" xtl="322.8" ytl="553.9" xbr="366.4" ybr="603.4" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1456.2" ytl="546.2" xbr="1499.4" ybr="595.8" z_order="0" />
+    <box label="pieton" occluded="0" xtl="325.8" ytl="527.2" xbr="361.0" ybr="601.2" z_order="0" />
+    <box label="pieton" occluded="0" xtl="0.4" ytl="483.9" xbr="27.0" ybr="629.1" z_order="0" />
+    <box label="voiture" occluded="0" xtl="1489.9" ytl="534.2" xbr="1540.3" ybr="599.6" z_order="0" />
+    <box label="pieton" occluded="0" xtl="1749.6" ytl="532.4" xbr="1826.5" ybr="625.4" z_order="0" />
+  <box label="moto" occluded="0" xtl="1720" ytl="560" xbr="1828" ybr="628" z_order="0" /></image>
+</annotations>

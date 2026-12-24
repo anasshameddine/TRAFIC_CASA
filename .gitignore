@@ -5,3 +5,5 @@ data/*.mp4
 *.pt
 bus.jpg
 __pycache__/
+
+data/annotation/*.zip
