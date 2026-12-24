@@ -6,3 +6,10 @@ scene1;camion;total;1
 scene1;velo;total;0
 scene1;pieton;total;7
 scene1;chien;total;0
+scene2;voiture;total;
+scene2;moto;total;
+scene2;bus;total;
+scene2;camion;total;
+scene2;velo;total;
+scene2;pieton;total;
+scene2;chien;total;
