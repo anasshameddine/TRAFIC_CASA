@@ -83,3 +83,8 @@ téléchargement par Python plantant sur le PC de test).
 - Le petit taxi est compté comme voiture ; le tricycle de charge n'a pas de classe.
 - Le floutage des visages et des plaques est approximatif : ne pas diffuser la vidéo sans la
   revoir. Loi 09-08 (CNDP). Ce dépôt doit rester privé (images non floutées).
+
+## Plusieurs sequences
+
+Les scenes 3 a 6 sont d autres minutes de la meme video (meme carrefour, lignes recalees).
+Analyse de toutes les scenes pas encore traitees : `python scripts/traiter_scenes.py`
