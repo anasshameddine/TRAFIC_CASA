@@ -1,0 +1,7 @@
+venv/
+videos/
+outputs/
+data/*.mp4
+*.pt
+bus.jpg
+__pycache__/
