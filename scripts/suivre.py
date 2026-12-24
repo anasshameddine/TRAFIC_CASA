@@ -92,11 +92,15 @@ if __name__ == "__main__":
                ["image", "id", "classe", "confiance", "x1", "y1", "x2", "y2"], observations)
     ecrire_csv(RACINE / f"data/resultats/{stem}_passages.csv",
                ["image", "id", "classe", "ligne", "sens"], [p.values() for p in passages])
-    tableau = erreurs(totaux(passages), lire_manuel(args.scene))
+    manuel = lire_manuel(args.scene)
+    tableau = erreurs(totaux(passages), manuel) if manuel else []
     ids = len({o[1] for o in observations})
-    ecrire_csv(RACINE / f"data/resultats/{stem}_erreurs.csv",
-               ["groupe", "classe", "manuel", "auto", "erreur_%"], tableau)
-    for ligne in tableau:
-        print(";".join(map(str, ligne)))
+    if manuel:
+        ecrire_csv(RACINE / f"data/resultats/{stem}_erreurs.csv",
+                   ["groupe", "classe", "manuel", "auto", "erreur_%"], tableau)
+        for ligne in tableau:
+            print(";".join(map(str, ligne)))
+    else:
+        print(f"Pas de comptage manuel : {len(passages)} passages, aucune erreur calculee.")
     print(f"images={images} fps={fps:.1f} numeros_attribues={ids}")
     ecrire_video(video, RACINE / f"outputs/suivi/{stem}.mp4", observations, passages, lignes)
