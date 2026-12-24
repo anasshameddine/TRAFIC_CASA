@@ -59,6 +59,18 @@ ByteTrack est retenu. La cible piétons (25 % au plus) est atteinte sur le total
 véhicules (15 % au plus) ne l'est pas**. Un contrôle visuel suggère que le comptage manuel a pu
 ignorer des voitures de la voie du fond : à recompter avant de conclure.
 
+### Chaussée et événements
+
+SegFormer-b0 (Cityscapes), vote sur 9 images, couvre 13,2 % de l'image. Contrôle visuel : **zone
+incomplète** (fond et droite de la chaussée absents, léger débordement sur le trottoir). La caméra
+étant fixe, les 20 images du critère partagent ce même masque : la cible n'est pas atteinte. Les
+événements utilisent donc la zone dessinée à la main (repli prévu) : 25 détections, contre 9 avec
+le masque SegFormer. Aucune des deux listes n'est encore comparée à une observation humaine.
+
+Modèle à télécharger dans `models/segformer-b0/` : `config.json`, `preprocessor_config.json` et
+`pytorch_model.bin` de `nvidia/segformer-b0-finetuned-cityscapes-1024-1024` (avec `curl.exe`, le
+téléchargement par Python plantant sur le PC de test).
+
 ## Limites
 
 - Une seule scène sur les trois prévues ; aucun chien visible, l'événement « chien » n'est testé

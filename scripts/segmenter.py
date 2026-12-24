@@ -1,7 +1,7 @@
 """T4 : zone de chaussée proposée par SegFormer (Cityscapes) sur une image de la scène.
 
 Usage : python scripts/segmenter.py --scene 1
-La première exécution télécharge le modèle depuis Hugging Face.
+Le modèle est lu dans models/segformer-b0 s'il y est, sinon téléchargé depuis Hugging Face.
 """
 import argparse
 from pathlib import Path
@@ -12,7 +12,8 @@ import torch
 from transformers import AutoImageProcessor, SegformerForSemanticSegmentation
 
 RACINE = Path(__file__).resolve().parents[1]
-MODELE = "nvidia/segformer-b0-finetuned-cityscapes-1024-1024"
+LOCAL = RACINE / "models/segformer-b0"
+MODELE = str(LOCAL) if LOCAL.exists() else "nvidia/segformer-b0-finetuned-cityscapes-1024-1024"
 
 a = argparse.ArgumentParser()
 a.add_argument("--scene", default="1")
