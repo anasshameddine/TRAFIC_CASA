@@ -88,3 +88,5 @@ téléchargement par Python plantant sur le PC de test).
 
 Les scenes 3 a 6 sont d autres minutes de la meme video (meme carrefour, lignes recalees).
 Analyse de toutes les scenes pas encore traitees : `python scripts/traiter_scenes.py`
+
+Toute la video, minute par minute (sauf la minute de controle) : `python scripts/serie.py`, resultats dans data/serie/minutes.csv.
