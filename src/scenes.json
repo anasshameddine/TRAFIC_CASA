@@ -4,5 +4,7 @@
   "scene3": "minute 02:00, bus et vélo",
   "scene4": "minute 05:00, piétons et motos",
   "scene5": "minute 17:00, voitures et motos",
-  "scene6": "minute 35:00, trafic proche"
+  "scene6": "minute 35:00, trafic proche",
+  "scene7": "minute 13:00, piétons",
+  "scene8": "minute 39:00, bus"
 }
