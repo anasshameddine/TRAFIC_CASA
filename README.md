@@ -4,6 +4,8 @@ Compter les véhicules et les piétons d'un carrefour réel, repérer les piéto
 chaussée. Projet du cours Image and Audio Processing (sujet n°21, *Vehicle Counting and Tracking*).
 Aucun modèle n'est entraîné.
 
+**Projet réalisé par** Anass Hameddine, Asmaa Naib et Adnane Bakhi.
+
 ## Chaîne de traitement
 
 Détection (YOLO11s ou RT-DETR-l) → suivi (ByteTrack ou BoT-SORT) → comptage par ligne →

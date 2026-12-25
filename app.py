@@ -111,6 +111,7 @@ with st.sidebar:
 
 st.title("Ce qui passe au carrefour")
 st.caption(f"Avenue Mohamed V, Marrakech. {libelle(scene)}.")
+st.caption("Projet réalisé par Anass Hameddine, Asmaa Naib et Adnane Bakhi.")
 
 video_source = RACINE / f"data/test_{scene}.mp4"
 if not video_source.exists():
